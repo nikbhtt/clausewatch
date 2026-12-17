@@ -1,0 +1,6 @@
+{
+  "saas_subscription.txt": {"effective_date": "2026-01-15", "initial_term_months": 12, "auto_renews": true, "renewal_term_months": 12, "non_renewal_notice_days": 90, "convenience_party": "supplier", "convenience_notice_days": 30, "cure_period_days": 30, "cap_type": "fees_period", "cap_months": 6, "payment_days": 15, "late_interest_pct_month": 2.0},
+  "cloud_hosting_msa.md": {"effective_date": "2026-04-01", "initial_term_months": 24, "auto_renews": false, "convenience_party": "either party", "convenience_notice_days": 60, "cap_type": "fees_period", "cap_months": 12, "payment_days": 30, "late_interest_pct_month": 1.5},
+  "data_annotation_sow.txt": {"effective_date": "2026-06-15", "initial_term_months": 6, "auto_renews": true, "renewal_term_months": 3, "non_renewal_notice_days": 30, "convenience_party": "customer", "convenience_notice_days": 15, "cap_type": "fixed_amount", "cap_amount": "INR 25,00,000", "payment_days": 45},
+  "marketing_agency.txt": {"effective_date": "2026-09-01", "initial_term_months": 12, "auto_renews": true, "non_renewal_notice_days": 45, "convenience_party": "client", "convenience_notice_days": 90, "payment_days": 60}
+}
