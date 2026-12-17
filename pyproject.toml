@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "clausewatch"
+version = "0.1.0"
+description = "Extract renewal, termination, liability-cap and payment terms from contracts, flag risky terms for a human and track opt-out deadlines."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Nikhil Bhatt" }]
+dependencies = []
+
+[project.optional-dependencies]
+pdf = ["pdfplumber>=0.10"]
+dev = ["pytest>=7"]
+
+[project.scripts]
+clausewatch = "clausewatch.cli:main"
+
+[tool.setuptools]
+packages = ["clausewatch"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
